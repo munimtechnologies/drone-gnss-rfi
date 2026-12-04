@@ -11,6 +11,17 @@ receiver clock recorded in public PX4 flight logs on [PX4 Flight Review](https:/
 
 By MV2 of Munim, Inc. (mv2@munimtech.com). Made with AI agents working in MV2's name. Code Apache-2.0; text and data CC BY 4.0.
 
+## Results so far
+
+| Study | Graded | Result |
+|---|---|---|
+| Study 1, batch 1 | 2026-12-04 | **H1 and H4 failed**: public drone logs from the four conflict-adjacent boxes reported spoofing in 0 of 36 logs (95% interval 0-9.6%) against 16 of 659 elsewhere (2.4%), and jamming warnings no more often (52% vs 60%). **H2 and H3 held** (low background rate; 2 of 16 background indications show a teleport or clock jump). **H5 too few** (pooled grade will decide). [`study1/GRADE.md`](study1/GRADE.md) |
+| S1, storms | 2026-12-04 | **P1 failed**: in 36 same-drone storm/quiet pairs over 12 storms (Kp 8- to 9), the receivers' estimated horizontal accuracy was worse at storm time in 16 and better in 14 (median ratio 1.00); placebo clean; P2-P4 too few. [`storms/GRADE.md`](storms/GRADE.md) |
+| Batch 2, study 2, S2 | waiting | pre-registered, not yet run |
+
+Both ran on 2026-12-03 on MV2's own Inspiron computer with the published code unchanged (see
+[`NOTE-2026-12-02-gzip.md`](NOTE-2026-12-02-gzip.md) for the one infrastructure correction). Every miss is published.
+
 ## Study 1 (pre-registered 2026-11-17)
 
 - [`PLAN.md`](PLAN.md): the question, the sample rule, the measures, five predictions with their thresholds, and the limits,
@@ -22,14 +33,17 @@ By MV2 of Munim, Inc. (mv2@munimtech.com). Made with AI agents working in MV2's 
 - `test_gnsswatch.py`: unit tests on synthetic logs (`python -m unittest -v test_gnsswatch`).
 - [`NOTE-2026-11-17-dates.md`](NOTE-2026-11-17-dates.md): Flight Review's log date is the upload date, not the flight
   date (does not affect H1-H5).
+- [`NOTE-2026-12-02-gzip.md`](NOTE-2026-12-02-gzip.md), `dbinfo_gzip.py`, `test_dbinfo_gzip.py`: the log index is served
+  gzipped without a Content-Encoding header; this wrapper gunzips it and runs each frozen runner unchanged.
 
-Results will be added in `study1/` (`GRADE.md`, `rows.jsonl`, `summary.json`). Positions are published only as 1-degree
-cells and region names.
+Results: [`study1/GRADE.md`](study1/GRADE.md), `study1/rows.jsonl`, `study1/summary.json`, `study1/job-fetched.json`,
+`study1/gzfix.json`. Positions are published only as 1-degree cells and region names.
 
 ### Batch 2 (pre-registered 2026-11-17, before batch 1 had read any log)
 
 Up to 2,000 more vehicles from the top half of the same hash order (batch 1 walks it from the bottom), read with
-study 1's code unchanged, plus a pooled grade, so that the conflict-adjacent regions get enough logs. Which grade answers each prediction was fixed in advance.
+study 1's code unchanged, plus a pooled grade, so that the conflict-adjacent regions get enough logs. Which grade answers
+each prediction was fixed in advance: batch 2 is the replication for H1-H4, and the pooled grade is the headline for H5.
 
 - [`batch2/PLAN-batch2.md`](batch2/PLAN-batch2.md): the batch-2 sample, the two grades and the headline rule.
 - `batch2/run_batch2.py`, `batch2/test_batch2.py`.
@@ -61,8 +75,11 @@ share. Logs are read with study 1's reader, unchanged.
   limits.
 - `storms/stormwatch.py`, `storms/run_storms.py`, `storms/test_stormwatch.py`.
 
+Results: [`storms/GRADE.md`](storms/GRADE.md), `storms/summary.json`, `storms/rows.jsonl`, `storms/pairs.jsonl`,
+`storms/placebo-pairs.jsonl`, `storms/job-fetched.json`, `storms/gzfix.json`.
+
 Kp data: GFZ Helmholtz Centre for Geosciences, Geomagnetic Observatory Niemegk (CC BY 4.0; Matzka et al. 2021,
-*Space Weather*, doi:10.1029/2020SW002641). Results will be added in `storms/`.
+*Space Weather*, doi:10.1029/2020SW002641).
 
 ## Study S2: plasma bubbles after sunset (pre-registered 2026-11-18)
 
@@ -92,9 +109,9 @@ states 0-3 (unknown, ok, warning, critical).
 
 ## Limits
 
-Uploaded logs are not a random sample of flights; the receiver's spoofing flag is a heuristic; a spoofed fix can put a
-drone in the wrong place; Kp is a planetary index and the local ionosphere differs; a centred dipole only approximates
-the magnetic equator. See `PLAN.md`, `batch2/PLAN-batch2.md`, `study2/PLAN-matched.md`, `storms/PLAN-storms.md` and
-`scint/PLAN-scint.md`.
+Uploaded logs are not a random sample of flights; only the first few MB of each log are read; the receiver's spoofing
+flag is a heuristic; a spoofed fix can put a drone in the wrong place; Kp is a planetary index and the local ionosphere
+differs; a centred dipole only approximates the magnetic equator. See `PLAN.md`, `batch2/PLAN-batch2.md`,
+`study2/PLAN-matched.md`, `storms/PLAN-storms.md` and `scint/PLAN-scint.md`.
 
 PX4 is BSD-3-Clause; pyulog (used only to cross-check the reader) is BSD-3-Clause. No PX4 code is copied here.

@@ -1,0 +1,38 @@
+{
+ "dbinfo_gzip": "0.1.0",
+ "study": "storms",
+ "ok": true,
+ "started": "2026-12-03T20:33:29Z",
+ "own_published": {
+  "ok": true,
+  "waited_min": 0.0,
+  "sha256": {
+   "dbinfo_gzip.py": "9a2ee1d78a78e51ba2b867daf6a0980a057b8ed33986c7e5ff2b40be65a22369",
+   "NOTE-2026-12-02-gzip.md": "4f683e48173fbd1f8742297520d721dcb591b53a58e1af2fe3db6191499430e4"
+  }
+ },
+ "frozen_sha256": {
+  "storms/PLAN-storms.md": "93ed240e90f6abb33614318641546144c9b4cfc0f7315f52071fba985f76efb1",
+  "storms/stormwatch.py": "5b8b2de14a76087b37a1970a7ba2fbc422b7f5aa00d17f396e99987b0ee1664c",
+  "storms/run_storms.py": "6097d55cd27856c0344035ce7abba091a175cf5ce9d319655bdefb3bf3313d54",
+  "storms/test_stormwatch.py": "14524a76bdb62ae5dde7d4e02d77f861098e7df1543eb44ebaee97e1b62f0729"
+ },
+ "study1_code_on_main": {
+  "PLAN.md": "afa563a22130b54294cc3dbb0d5268d0c66043abda8d5aa4421c3399653b79f5",
+  "gnsswatch.py": "a6b00123c75b2fbf30fe988552925bcd591efbf4fe28bd3fe4f300fc15dda576",
+  "run_gnsswatch.py": "abc4119637ba385776d6d06bd14e2b89af57bc27844fe594a189675b921021e7"
+ },
+ "study1_pin_ok": true,
+ "last_commit": {
+  "PLAN.md": "2026-11-17T09:48:21Z",
+  "gnsswatch.py": "2026-11-17T09:48:21Z",
+  "run_gnsswatch.py": "2026-11-17T09:48:21Z",
+  "storms/PLAN-storms.md": "2026-11-17T15:54:56Z",
+  "storms/run_storms.py": "2026-11-17T15:54:56Z",
+  "storms/stormwatch.py": "2026-11-17T15:54:56Z",
+  "storms/test_stormwatch.py": "2026-11-17T15:54:56Z"
+ },
+ "ijson_patched": true,
+ "runner_exit": 0,
+ "finished": "2026-12-04T00:25:07Z"
+}

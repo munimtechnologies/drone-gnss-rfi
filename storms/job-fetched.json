@@ -1,0 +1,203 @@
+{
+ "run_storms": "0.1.0",
+ "stormwatch": "0.1.0",
+ "ok": true,
+ "started": "2026-12-03T20:33:40Z",
+ "settings": {
+  "budget_min": 240,
+  "real_min": 180,
+  "max_reads": 2400,
+  "read_bytes": 2000000,
+  "min_gap_s": 6.0
+ },
+ "published_check": {
+  "ok": true,
+  "waited_min": 0.0,
+  "sha256": {
+   "storms/PLAN-storms.md": "93ed240e90f6abb33614318641546144c9b4cfc0f7315f52071fba985f76efb1",
+   "storms/stormwatch.py": "5b8b2de14a76087b37a1970a7ba2fbc422b7f5aa00d17f396e99987b0ee1664c",
+   "storms/run_storms.py": "6097d55cd27856c0344035ce7abba091a175cf5ce9d319655bdefb3bf3313d54"
+  }
+ },
+ "study1_code": {
+  "sha256": {
+   "gnsswatch.py": "a6b00123c75b2fbf30fe988552925bcd591efbf4fe28bd3fe4f300fc15dda576",
+   "run_gnsswatch.py": "abc4119637ba385776d6d06bd14e2b89af57bc27844fe594a189675b921021e7"
+  },
+  "gnsswatch": "0.1.0",
+  "run_gnsswatch": "0.1.0"
+ },
+ "kp": {
+  "url": "https://kp.gfz.de/app/files/Kp_ap_since_1932.txt",
+  "bytes": 16643562,
+  "sha256": "159db9fd2cf9b8177328d190681c022e01c98241c30e4debe433abc1b0e3bb30",
+  "intervals_kept": 12432,
+  "last_interval": "2026-12-02T21",
+  "source": "GFZ Helmholtz Centre for Geosciences, Geomagnetic Observatory Niemegk (CC BY 4.0); Matzka et al. 2021, Space Weather, doi:10.1029/2020SW002641"
+ },
+ "events": {
+  "real": 12,
+  "placebo": 9,
+  "all": [
+   {
+    "id": "2024-05-10T15",
+    "kind": "real",
+    "max_kp": 9.0,
+    "start": "2024-05-10T15",
+    "end": "2024-05-12T00"
+   },
+   {
+    "id": "2024-10-10T15",
+    "kind": "real",
+    "max_kp": 8.667,
+    "start": "2024-10-10T15",
+    "end": "2024-10-11T12"
+   },
+   {
+    "id": "2025-11-12T00",
+    "kind": "real",
+    "max_kp": 8.667,
+    "start": "2025-11-12T00",
+    "end": "2025-11-12T12"
+   },
+   {
+    "id": "2026-01-19T18",
+    "kind": "real",
+    "max_kp": 8.667,
+    "start": "2026-01-19T18",
+    "end": "2026-01-21T00"
+   },
+   {
+    "id": "2023-04-23T18",
+    "kind": "real",
+    "max_kp": 8.333,
+    "start": "2023-04-23T18",
+    "end": "2023-04-24T06"
+   },
+   {
+    "id": "2024-03-24T15",
+    "kind": "real",
+    "max_kp": 8.333,
+    "start": "2024-03-24T15",
+    "end": "2024-03-24T18"
+   },
+   {
+    "id": "2023-03-24T03",
+    "kind": "real",
+    "max_kp": 8.0,
+    "start": "2023-03-24T03",
+    "end": "2023-03-24T06"
+   },
+   {
+    "id": "2024-08-12T12",
+    "kind": "real",
+    "max_kp": 8.0,
+    "start": "2024-08-12T12",
+    "end": "2024-08-12T18"
+   },
+   {
+    "id": "2025-01-01T15",
+    "kind": "real",
+    "max_kp": 8.0,
+    "start": "2025-01-01T15",
+    "end": "2025-01-01T18"
+   },
+   {
+    "id": "2024-06-28T12",
+    "kind": "real",
+    "max_kp": 7.667,
+    "start": "2024-06-28T12",
+    "end": "2024-06-28T15"
+   },
+   {
+    "id": "2025-04-16T18",
+    "kind": "real",
+    "max_kp": 7.667,
+    "start": "2025-04-16T18",
+    "end": "2025-04-16T21"
+   },
+   {
+    "id": "2025-06-01T06",
+    "kind": "real",
+    "max_kp": 7.667,
+    "start": "2025-06-01T06",
+    "end": "2025-06-01T09"
+   },
+   {
+    "id": "placebo-2024-05-10T15",
+    "kind": "placebo",
+    "max_kp": 5.333,
+    "start": "2024-04-12T15",
+    "end": "2024-04-14T00"
+   },
+   {
+    "id": "placebo-2026-01-19T18",
+    "kind": "placebo",
+    "max_kp": 6.0,
+    "start": "2025-12-22T18",
+    "end": "2025-12-24T00"
+   },
+   {
+    "id": "placebo-2024-03-24T15",
+    "kind": "placebo",
+    "max_kp": 4.333,
+    "start": "2024-02-25T15",
+    "end": "2024-02-25T18"
+   },
+   {
+    "id": "placebo-2023-03-24T03",
+    "kind": "placebo",
+    "max_kp": 6.0,
+    "start": "2023-02-24T03",
+    "end": "2023-02-24T06"
+   },
+   {
+    "id": "placebo-2024-08-12T12",
+    "kind": "placebo",
+    "max_kp": 3.333,
+    "start": "2024-07-15T12",
+    "end": "2024-07-15T18"
+   },
+   {
+    "id": "placebo-2025-01-01T15",
+    "kind": "placebo",
+    "max_kp": 4.333,
+    "start": "2024-12-04T15",
+    "end": "2024-12-04T18"
+   },
+   {
+    "id": "placebo-2024-06-28T12",
+    "kind": "placebo",
+    "max_kp": 6.0,
+    "start": "2024-05-31T12",
+    "end": "2024-05-31T15"
+   },
+   {
+    "id": "placebo-2025-04-16T18",
+    "kind": "placebo",
+    "max_kp": 5.667,
+    "start": "2025-03-19T18",
+    "end": "2025-03-19T21"
+   },
+   {
+    "id": "placebo-2025-06-01T06",
+    "kind": "placebo",
+    "max_kp": 5.333,
+    "start": "2025-05-04T06",
+    "end": "2025-05-04T09"
+   }
+  ]
+ },
+ "dbinfo": {
+  "entries": 498808,
+  "eligible_logs": 199657,
+  "in_windows": 41502,
+  "window_days": 300
+ },
+ "stop_real": "done",
+ "stop_placebo": "done",
+ "reads": 2300,
+ "pairs": 40,
+ "placebo_pairs": 78,
+ "minutes": 230.1
+}

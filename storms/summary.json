@@ -1,0 +1,724 @@
+{
+ "stormwatch": "0.1.0",
+ "events": [
+  {
+   "id": "2024-05-10T15",
+   "kind": "real",
+   "max_kp": 9.0,
+   "severe_intervals": 11,
+   "start": "2024-05-10T15",
+   "end": "2024-05-12T00",
+   "storm_upload": [
+    "2024-05-10",
+    "2024-05-13"
+   ],
+   "control_upload": [
+    "2024-04-28",
+    "2024-05-08"
+   ],
+   "vehicles_both_sides": 43,
+   "vehicles_tried": 43,
+   "storm_reads": 84,
+   "storm_accepted": 4,
+   "control_reads": 6,
+   "pairs": 2,
+   "cut": false
+  },
+  {
+   "id": "2024-10-10T15",
+   "kind": "real",
+   "max_kp": 8.667,
+   "severe_intervals": 7,
+   "start": "2024-10-10T15",
+   "end": "2024-10-11T12",
+   "storm_upload": [
+    "2024-10-10",
+    "2024-10-13"
+   ],
+   "control_upload": [
+    "2024-09-28",
+    "2024-10-08"
+   ],
+   "vehicles_both_sides": 62,
+   "vehicles_tried": 62,
+   "storm_reads": 131,
+   "storm_accepted": 10,
+   "control_reads": 18,
+   "pairs": 8,
+   "cut": false
+  },
+  {
+   "id": "2025-11-12T00",
+   "kind": "real",
+   "max_kp": 8.667,
+   "severe_intervals": 3,
+   "start": "2025-11-12T00",
+   "end": "2025-11-12T12",
+   "storm_upload": [
+    "2025-11-12",
+    "2025-11-14"
+   ],
+   "control_upload": [
+    "2025-10-31",
+    "2025-11-10"
+   ],
+   "vehicles_both_sides": 88,
+   "vehicles_tried": 88,
+   "storm_reads": 151,
+   "storm_accepted": 14,
+   "control_reads": 35,
+   "pairs": 4,
+   "cut": false
+  },
+  {
+   "id": "2026-01-19T18",
+   "kind": "real",
+   "max_kp": 8.667,
+   "severe_intervals": 4,
+   "start": "2026-01-19T18",
+   "end": "2026-01-21T00",
+   "storm_upload": [
+    "2026-01-19",
+    "2026-01-22"
+   ],
+   "control_upload": [
+    "2026-01-07",
+    "2026-01-17"
+   ],
+   "vehicles_both_sides": 100,
+   "vehicles_tried": 100,
+   "storm_reads": 188,
+   "storm_accepted": 16,
+   "control_reads": 27,
+   "pairs": 13,
+   "cut": false
+  },
+  {
+   "id": "2023-04-23T18",
+   "kind": "real",
+   "max_kp": 8.333,
+   "severe_intervals": 2,
+   "start": "2023-04-23T18",
+   "end": "2023-04-24T06",
+   "storm_upload": [
+    "2023-04-23",
+    "2023-04-26"
+   ],
+   "control_upload": [
+    "2023-04-11",
+    "2023-04-21"
+   ],
+   "vehicles_both_sides": 0,
+   "vehicles_tried": 0,
+   "storm_reads": 0,
+   "storm_accepted": 0,
+   "control_reads": 0,
+   "pairs": 0,
+   "cut": false
+  },
+  {
+   "id": "2024-03-24T15",
+   "kind": "real",
+   "max_kp": 8.333,
+   "severe_intervals": 1,
+   "start": "2024-03-24T15",
+   "end": "2024-03-24T18",
+   "storm_upload": [
+    "2024-03-24",
+    "2024-03-26"
+   ],
+   "control_upload": [
+    "2024-03-12",
+    "2024-03-22"
+   ],
+   "vehicles_both_sides": 51,
+   "vehicles_tried": 51,
+   "storm_reads": 94,
+   "storm_accepted": 0,
+   "control_reads": 0,
+   "pairs": 0,
+   "cut": false
+  },
+  {
+   "id": "2023-03-24T03",
+   "kind": "real",
+   "max_kp": 8.0,
+   "severe_intervals": 1,
+   "start": "2023-03-24T03",
+   "end": "2023-03-24T06",
+   "storm_upload": [
+    "2023-03-24",
+    "2023-03-26"
+   ],
+   "control_upload": [
+    "2023-03-12",
+    "2023-03-22"
+   ],
+   "vehicles_both_sides": 0,
+   "vehicles_tried": 0,
+   "storm_reads": 0,
+   "storm_accepted": 0,
+   "control_reads": 0,
+   "pairs": 0,
+   "cut": false
+  },
+  {
+   "id": "2024-08-12T12",
+   "kind": "real",
+   "max_kp": 8.0,
+   "severe_intervals": 2,
+   "start": "2024-08-12T12",
+   "end": "2024-08-12T18",
+   "storm_upload": [
+    "2024-08-12",
+    "2024-08-14"
+   ],
+   "control_upload": [
+    "2024-07-31",
+    "2024-08-10"
+   ],
+   "vehicles_both_sides": 93,
+   "vehicles_tried": 92,
+   "storm_reads": 177,
+   "storm_accepted": 12,
+   "control_reads": 22,
+   "pairs": 12,
+   "cut": false
+  },
+  {
+   "id": "2025-01-01T15",
+   "kind": "real",
+   "max_kp": 8.0,
+   "severe_intervals": 1,
+   "start": "2025-01-01T15",
+   "end": "2025-01-01T18",
+   "storm_upload": [
+    "2025-01-01",
+    "2025-01-03"
+   ],
+   "control_upload": [
+    "2024-12-20",
+    "2024-12-30"
+   ],
+   "vehicles_both_sides": 43,
+   "vehicles_tried": 42,
+   "storm_reads": 89,
+   "storm_accepted": 0,
+   "control_reads": 0,
+   "pairs": 0,
+   "cut": false
+  },
+  {
+   "id": "2024-06-28T12",
+   "kind": "real",
+   "max_kp": 7.667,
+   "severe_intervals": 1,
+   "start": "2024-06-28T12",
+   "end": "2024-06-28T15",
+   "storm_upload": [
+    "2024-06-28",
+    "2024-06-30"
+   ],
+   "control_upload": [
+    "2024-06-16",
+    "2024-06-26"
+   ],
+   "vehicles_both_sides": 38,
+   "vehicles_tried": 38,
+   "storm_reads": 79,
+   "storm_accepted": 0,
+   "control_reads": 0,
+   "pairs": 0,
+   "cut": false
+  },
+  {
+   "id": "2025-04-16T18",
+   "kind": "real",
+   "max_kp": 7.667,
+   "severe_intervals": 1,
+   "start": "2025-04-16T18",
+   "end": "2025-04-16T21",
+   "storm_upload": [
+    "2025-04-16",
+    "2025-04-18"
+   ],
+   "control_upload": [
+    "2025-04-04",
+    "2025-04-14"
+   ],
+   "vehicles_both_sides": 55,
+   "vehicles_tried": 54,
+   "storm_reads": 105,
+   "storm_accepted": 0,
+   "control_reads": 0,
+   "pairs": 0,
+   "cut": false
+  },
+  {
+   "id": "2025-06-01T06",
+   "kind": "real",
+   "max_kp": 7.667,
+   "severe_intervals": 1,
+   "start": "2025-06-01T06",
+   "end": "2025-06-01T09",
+   "storm_upload": [
+    "2025-06-01",
+    "2025-06-03"
+   ],
+   "control_upload": [
+    "2025-05-20",
+    "2025-05-30"
+   ],
+   "vehicles_both_sides": 76,
+   "vehicles_tried": 75,
+   "storm_reads": 160,
+   "storm_accepted": 1,
+   "control_reads": 3,
+   "pairs": 1,
+   "cut": false
+  },
+  {
+   "id": "placebo-2024-05-10T15",
+   "kind": "placebo",
+   "max_kp": 5.333,
+   "severe_intervals": 0,
+   "start": "2024-04-12T15",
+   "end": "2024-04-14T00",
+   "storm_upload": [
+    "2024-04-12",
+    "2024-04-15"
+   ],
+   "control_upload": [
+    "2024-03-31",
+    "2024-04-10"
+   ],
+   "vehicles_both_sides": 48,
+   "vehicles_tried": 48,
+   "storm_reads": 89,
+   "storm_accepted": 13,
+   "control_reads": 26,
+   "pairs": 12,
+   "cut": false,
+   "of": "2024-05-10T15",
+   "shift_d": 28
+  },
+  {
+   "id": "placebo-2026-01-19T18",
+   "kind": "placebo",
+   "max_kp": 6.0,
+   "severe_intervals": 0,
+   "start": "2025-12-22T18",
+   "end": "2025-12-24T00",
+   "storm_upload": [
+    "2025-12-22",
+    "2025-12-25"
+   ],
+   "control_upload": [
+    "2025-12-10",
+    "2025-12-20"
+   ],
+   "vehicles_both_sides": 68,
+   "vehicles_tried": 68,
+   "storm_reads": 106,
+   "storm_accepted": 20,
+   "control_reads": 30,
+   "pairs": 15,
+   "cut": false,
+   "of": "2026-01-19T18",
+   "shift_d": 28
+  },
+  {
+   "id": "placebo-2024-03-24T15",
+   "kind": "placebo",
+   "max_kp": 4.333,
+   "severe_intervals": 0,
+   "start": "2024-02-25T15",
+   "end": "2024-02-25T18",
+   "storm_upload": [
+    "2024-02-25",
+    "2024-02-27"
+   ],
+   "control_upload": [
+    "2024-02-13",
+    "2024-02-23"
+   ],
+   "vehicles_both_sides": 38,
+   "vehicles_tried": 38,
+   "storm_reads": 71,
+   "storm_accepted": 8,
+   "control_reads": 19,
+   "pairs": 7,
+   "cut": false,
+   "of": "2024-03-24T15",
+   "shift_d": 28
+  },
+  {
+   "id": "placebo-2023-03-24T03",
+   "kind": "placebo",
+   "max_kp": 6.0,
+   "severe_intervals": 0,
+   "start": "2023-02-24T03",
+   "end": "2023-02-24T06",
+   "storm_upload": [
+    "2023-02-24",
+    "2023-02-26"
+   ],
+   "control_upload": [
+    "2023-02-12",
+    "2023-02-22"
+   ],
+   "vehicles_both_sides": 0,
+   "vehicles_tried": 0,
+   "storm_reads": 0,
+   "storm_accepted": 0,
+   "control_reads": 0,
+   "pairs": 0,
+   "cut": false,
+   "of": "2023-03-24T03",
+   "shift_d": 28
+  },
+  {
+   "id": "placebo-2024-08-12T12",
+   "kind": "placebo",
+   "max_kp": 3.333,
+   "severe_intervals": 0,
+   "start": "2024-07-15T12",
+   "end": "2024-07-15T18",
+   "storm_upload": [
+    "2024-07-15",
+    "2024-07-17"
+   ],
+   "control_upload": [
+    "2024-07-03",
+    "2024-07-13"
+   ],
+   "vehicles_both_sides": 84,
+   "vehicles_tried": 83,
+   "storm_reads": 138,
+   "storm_accepted": 21,
+   "control_reads": 40,
+   "pairs": 20,
+   "cut": false,
+   "of": "2024-08-12T12",
+   "shift_d": 28
+  },
+  {
+   "id": "placebo-2025-01-01T15",
+   "kind": "placebo",
+   "max_kp": 4.333,
+   "severe_intervals": 0,
+   "start": "2024-12-04T15",
+   "end": "2024-12-04T18",
+   "storm_upload": [
+    "2024-12-04",
+    "2024-12-06"
+   ],
+   "control_upload": [
+    "2024-11-22",
+    "2024-12-02"
+   ],
+   "vehicles_both_sides": 36,
+   "vehicles_tried": 36,
+   "storm_reads": 61,
+   "storm_accepted": 10,
+   "control_reads": 17,
+   "pairs": 8,
+   "cut": false,
+   "of": "2025-01-01T15",
+   "shift_d": 28
+  },
+  {
+   "id": "placebo-2024-06-28T12",
+   "kind": "placebo",
+   "max_kp": 6.0,
+   "severe_intervals": 0,
+   "start": "2024-05-31T12",
+   "end": "2024-05-31T15",
+   "storm_upload": [
+    "2024-05-31",
+    "2024-06-02"
+   ],
+   "control_upload": [
+    "2024-05-19",
+    "2024-05-29"
+   ],
+   "vehicles_both_sides": 32,
+   "vehicles_tried": 31,
+   "storm_reads": 49,
+   "storm_accepted": 8,
+   "control_reads": 21,
+   "pairs": 6,
+   "cut": false,
+   "of": "2024-06-28T12",
+   "shift_d": 28
+  },
+  {
+   "id": "placebo-2025-04-16T18",
+   "kind": "placebo",
+   "max_kp": 5.667,
+   "severe_intervals": 0,
+   "start": "2025-03-19T18",
+   "end": "2025-03-19T21",
+   "storm_upload": [
+    "2025-03-19",
+    "2025-03-21"
+   ],
+   "control_upload": [
+    "2025-03-07",
+    "2025-03-17"
+   ],
+   "vehicles_both_sides": 60,
+   "vehicles_tried": 59,
+   "storm_reads": 100,
+   "storm_accepted": 14,
+   "control_reads": 22,
+   "pairs": 7,
+   "cut": false,
+   "of": "2025-04-16T18",
+   "shift_d": 28
+  },
+  {
+   "id": "placebo-2025-06-01T06",
+   "kind": "placebo",
+   "max_kp": 5.333,
+   "severe_intervals": 0,
+   "start": "2025-05-04T06",
+   "end": "2025-05-04T09",
+   "storm_upload": [
+    "2025-05-04",
+    "2025-05-06"
+   ],
+   "control_upload": [
+    "2025-04-22",
+    "2025-05-02"
+   ],
+   "vehicles_both_sides": 73,
+   "vehicles_tried": 72,
+   "storm_reads": 137,
+   "storm_accepted": 5,
+   "control_reads": 5,
+   "pairs": 3,
+   "cut": false,
+   "of": "2025-06-01T06",
+   "shift_d": 28
+  }
+ ],
+ "v1_pyulog": [
+  {
+   "pyulog_rows": 1193,
+   "rows": 1193,
+   "fix_compared": true,
+   "match": true,
+   "log_id": "5bca66be-b428-418a-bdc0-6bf53e45f63c"
+  },
+  {
+   "pyulog_rows": 51,
+   "rows": 51,
+   "fix_compared": true,
+   "match": true,
+   "log_id": "1cdd5a5e-79a9-47db-9226-0fe4edcdee13"
+  },
+  {
+   "pyulog_rows": 47,
+   "rows": 47,
+   "fix_compared": true,
+   "match": true,
+   "log_id": "a9d7ccac-9fc1-4d13-b42e-62ea3adfc882"
+  }
+ ],
+ "v1_result": "held",
+ "grade": {
+  "P1_eph": {
+   "pairs": 36,
+   "worse": 16,
+   "better": 14,
+   "ties": 6,
+   "p": 0.427768,
+   "median_ratio": 1.0,
+   "min_untied": 30,
+   "result": "failed"
+  },
+  "P1b_eph_same_time_of_day": {
+   "pairs": 27,
+   "worse": 12,
+   "better": 9,
+   "ties": 6,
+   "p": 0.331812,
+   "median_ratio": 1.0,
+   "min_untied": 20,
+   "result": "failed"
+  },
+  "P2_sats": {
+   "pairs": 40,
+   "worse": 13,
+   "better": 10,
+   "ties": 17,
+   "p": 0.33882,
+   "median_drop": 0.0,
+   "result": "too few"
+  },
+  "P3_fix_loss": {
+   "pairs": 40,
+   "worse": 0,
+   "better": 1,
+   "ties": 39,
+   "p": 1.0,
+   "result": "too few"
+  },
+  "P4_rtk_fixed": {
+   "pairs": 11,
+   "worse": 1,
+   "better": 3,
+   "ties": 7,
+   "p": 0.9375,
+   "result": "too few"
+  },
+  "P0_placebo_eph": {
+   "pairs": 75,
+   "worse": 38,
+   "better": 34,
+   "ties": 3,
+   "p": 0.361974,
+   "median_ratio": 1.0011,
+   "min_untied": 30,
+   "result": "clean"
+  },
+  "headline": "no storm effect on estimated horizontal accuracy at the pre-registered thresholds"
+ },
+ "described": {
+  "eph_ratio_by_event": {
+   "2024-05-10T15": {
+    "pairs": 2,
+    "worse": 0,
+    "median_ratio": 0.9342
+   },
+   "2024-08-12T12": {
+    "pairs": 9,
+    "worse": 5,
+    "median_ratio": 1.0261
+   },
+   "2024-10-10T15": {
+    "pairs": 8,
+    "worse": 4,
+    "median_ratio": 0.9294
+   },
+   "2025-06-01T06": {
+    "pairs": 1,
+    "worse": 0,
+    "median_ratio": 0.6508
+   },
+   "2025-11-12T00": {
+    "pairs": 3,
+    "worse": 0,
+    "median_ratio": 1.0
+   },
+   "2026-01-19T18": {
+    "pairs": 13,
+    "worse": 7,
+    "median_ratio": 1.0014
+   }
+  },
+  "eph_ratio_by_storm_kp": {
+   "8- or more": {
+    "pairs": 16,
+    "worse": 6,
+    "median_ratio": 1.0
+   },
+   "below 8-": {
+    "pairs": 20,
+    "worse": 10,
+    "median_ratio": 1.0003
+   }
+  },
+  "eph_ratio_by_latitude": {
+   "|lat| 30 to 50": {
+    "pairs": 17,
+    "worse": 6,
+    "median_ratio": 1.0
+   },
+   "|lat| 50 or more": {
+    "pairs": 3,
+    "worse": 2,
+    "median_ratio": 1.7887
+   },
+   "|lat| < 30": {
+    "pairs": 16,
+    "worse": 8,
+    "median_ratio": 1.0007
+   }
+  }
+ },
+ "described_placebo": {
+  "eph_ratio_by_event": {
+   "placebo-2024-03-24T15": {
+    "pairs": 6,
+    "worse": 4,
+    "median_ratio": 1.1912
+   },
+   "placebo-2024-05-10T15": {
+    "pairs": 12,
+    "worse": 8,
+    "median_ratio": 1.4367
+   },
+   "placebo-2024-06-28T12": {
+    "pairs": 6,
+    "worse": 1,
+    "median_ratio": 0.8625
+   },
+   "placebo-2024-08-12T12": {
+    "pairs": 19,
+    "worse": 8,
+    "median_ratio": 0.9979
+   },
+   "placebo-2025-01-01T15": {
+    "pairs": 7,
+    "worse": 4,
+    "median_ratio": 1.064
+   },
+   "placebo-2025-04-16T18": {
+    "pairs": 7,
+    "worse": 2,
+    "median_ratio": 0.9245
+   },
+   "placebo-2025-06-01T06": {
+    "pairs": 3,
+    "worse": 2,
+    "median_ratio": 1.7421
+   },
+   "placebo-2026-01-19T18": {
+    "pairs": 15,
+    "worse": 9,
+    "median_ratio": 1.0539
+   }
+  },
+  "eph_ratio_by_storm_kp": {
+   "below 8-": {
+    "pairs": 75,
+    "worse": 38,
+    "median_ratio": 1.0011
+   }
+  },
+  "eph_ratio_by_latitude": {
+   "unknown": {
+    "pairs": 1,
+    "worse": 1,
+    "median_ratio": 34.2242
+   },
+   "|lat| 30 to 50": {
+    "pairs": 41,
+    "worse": 20,
+    "median_ratio": 1.0
+   },
+   "|lat| 50 or more": {
+    "pairs": 6,
+    "worse": 5,
+    "median_ratio": 1.1837
+   },
+   "|lat| < 30": {
+    "pairs": 27,
+    "worse": 12,
+    "median_ratio": 0.9603
+   }
+  }
+ }
+}

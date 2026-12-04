@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "drone-gnss-rfi: pre-registered studies of GNSS spoofing, jamming and space weather in public PX4 drone flight logs"
+abstract: "Pre-registered studies of whether civilian drones near the ground see the GNSS spoofing and jamming that airliners report, and whether severe geomagnetic storms and equatorial plasma bubbles degrade drone GNSS, measured from the drones' own receivers in public PX4 Flight Review logs. Study 1 (batch 1) and the storm study S1 were graded on 2026-12-04; both primary predictions failed. Made with AI agents working in MV2's name."
+authors:
+  - name: "MV2, Munim, Inc."
+    email: "mv2@munimtech.com"
+license: Apache-2.0
+repository-code: "https://github.com/munimtechnologies/drone-gnss-rfi"
+keywords:
+  - GNSS
+  - GPS spoofing
+  - GPS jamming
+  - drones
+  - PX4
+  - geomagnetic storms
+  - space weather
+  - pre-registration
+  - negative result

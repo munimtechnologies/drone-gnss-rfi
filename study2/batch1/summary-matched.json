@@ -1,0 +1,522 @@
+{
+ "gpsjam_match": "0.1.0",
+ "attribution": "Aircraft interference data: GPSJam (gpsjam.org) by John Wiseman, from airplanes.live and ADS-B Exchange aircraft navigation-accuracy reports.",
+ "rows_input": {
+  "path": "study1/rows.jsonl",
+  "sha256": "8160b47afc021670db68a52c26f34b3599cdb455bd493b5c113680cbe79338f7",
+  "rows": 2088
+ },
+ "candidates": {
+  "measured": 1562,
+  "located": 1440,
+  "dated": 1374,
+  "logs": 1374,
+  "days": 741
+ },
+ "grade": {
+  "threshold": 0.05,
+  "known": 1087,
+  "exposed": 62,
+  "M1_spoof_exposed_vs_not": {
+   "exposed": [
+    1,
+    33
+   ],
+   "unexposed": [
+    13,
+    528
+   ],
+   "exposed_ci": [
+    0.00536941053687183,
+    0.1531872538211892
+   ],
+   "unexposed_ci": [
+    0.014444231422031913,
+    0.04166545751960233
+   ],
+   "diff": 0.0057,
+   "p": 0.5764373152237786,
+   "result": "failed"
+  },
+  "M2_spoof_dose": {
+   "n": [
+    14,
+    547
+   ],
+   "auc": 0.5995,
+   "p": 0.1002185763320837,
+   "result": "failed"
+  },
+  "M3_jam_disarmed_exposed_vs_not": {
+   "n": [
+    3,
+    52
+   ],
+   "result": "too few"
+  },
+  "M4_manipulated_exposed_vs_not": {
+   "exposed": [
+    0,
+    62
+   ],
+   "unexposed": [
+    5,
+    1025
+   ],
+   "exposed_ci": [
+    0.0,
+    0.058344072101372484
+   ],
+   "unexposed_ci": [
+    0.002085356783092099,
+    0.0113680851462017
+   ],
+   "diff": -0.0049,
+   "p": 1.0,
+   "result": "failed"
+  }
+ },
+ "described": {
+  "records": 1374,
+  "known": 1087,
+  "day_status": {
+   "ok": 1087,
+   "low coverage": 274,
+   "suspect day": 10,
+   "no gpsjam day": 3
+  },
+  "bins": [
+   {
+    "share": [
+     0.0,
+     0.01
+    ],
+    "logs": 984,
+    "spoof_reporting": 506,
+    "spoof_any": 13,
+    "spoof_sustained": 1,
+    "jam_reporting": 464,
+    "jam_warn": 266,
+    "manipulated": 4,
+    "jam_dis_median": 6.0
+   },
+   {
+    "share": [
+     0.01,
+     0.02
+    ],
+    "logs": 16,
+    "spoof_reporting": 8,
+    "spoof_any": 0,
+    "spoof_sustained": 0,
+    "jam_reporting": 6,
+    "jam_warn": 3,
+    "manipulated": 1,
+    "jam_dis_median": null
+   },
+   {
+    "share": [
+     0.02,
+     0.05
+    ],
+    "logs": 25,
+    "spoof_reporting": 14,
+    "spoof_any": 0,
+    "spoof_sustained": 0,
+    "jam_reporting": 14,
+    "jam_warn": 8,
+    "manipulated": 0,
+    "jam_dis_median": 44.0
+   },
+   {
+    "share": [
+     0.05,
+     0.1
+    ],
+    "logs": 20,
+    "spoof_reporting": 11,
+    "spoof_any": 0,
+    "spoof_sustained": 0,
+    "jam_reporting": 7,
+    "jam_warn": 5,
+    "manipulated": 0,
+    "jam_dis_median": 12.5
+   },
+   {
+    "share": [
+     0.1,
+     1.0
+    ],
+    "logs": 42,
+    "spoof_reporting": 22,
+    "spoof_any": 1,
+    "spoof_sustained": 1,
+    "jam_reporting": 16,
+    "jam_warn": 11,
+    "manipulated": 0,
+    "jam_dis_median": 11
+   }
+  ],
+  "m1_other_thresholds": {
+   "0.02": {
+    "exposed": [
+     1,
+     47
+    ],
+    "unexposed": [
+     13,
+     514
+    ],
+    "exposed_ci": [
+     0.0037657680385967812,
+     0.11112981041629329
+    ],
+    "unexposed_ci": [
+     0.014839203403948875,
+     0.042787427898715744
+    ],
+    "diff": -0.004,
+    "p": 0.7106311324094974,
+    "result": "failed"
+   },
+   "0.1": {
+    "exposed": [
+     1,
+     22
+    ],
+    "unexposed": [
+     13,
+     539
+    ],
+    "exposed_ci": [
+     0.00806942762126385,
+     0.21798045838657332
+    ],
+    "unexposed_ci": [
+     0.014148344671359456,
+     0.0408243519342457
+    ],
+    "diff": 0.0213,
+    "p": 0.43266534701006415,
+    "result": "failed"
+   }
+  },
+  "exposed_cells_1deg": {
+   "39,32": {
+    "logs": 8,
+    "spoof_reporting": 6,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "55,48": {
+    "logs": 4,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "56,43": {
+    "logs": 3,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "41,29": {
+    "logs": 3,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "40,30": {
+    "logs": 3,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "54,36": {
+    "logs": 3,
+    "spoof_reporting": 3,
+    "spoof_any": 1,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "40,33": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "55,37": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "40,32": {
+    "logs": 2,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "53,27": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "baltic"
+    ]
+   },
+   "54,40": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "34,33": {
+    "logs": 2,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "60,30": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "32,34": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "41,28": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "38,38": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "56,44": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "55,34": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "54,39": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "32,35": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "31,34": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "56,23": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "baltic"
+    ]
+   },
+   "40,48": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "59,28": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "baltic"
+    ]
+   },
+   "30,31": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "41,48": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "56,37": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "38,34": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "40,29": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "39,117": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "59,30": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "31,35": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "61,24": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "57,39": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "24,55": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "gulf"
+    ]
+   }
+  }
+ }
+}

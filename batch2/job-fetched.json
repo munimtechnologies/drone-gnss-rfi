@@ -1,0 +1,36 @@
+{
+ "run_gnsswatch": "0.1.0",
+ "gnsswatch": "0.1.0",
+ "ok": true,
+ "started": "2026-12-07T13:22:46Z",
+ "settings": {
+  "max_logs": 2000,
+  "budget_min": 240.0,
+  "read_bytes": 5000000,
+  "delay_s": 5.0
+ },
+ "published_check": {
+  "ok": true,
+  "waited_min": 0.0,
+  "sha256": {
+   "PLAN.md": "afa563a22130b54294cc3dbb0d5268d0c66043abda8d5aa4421c3399653b79f5",
+   "gnsswatch.py": "a6b00123c75b2fbf30fe988552925bcd591efbf4fe28bd3fe4f300fc15dda576",
+   "run_gnsswatch.py": "abc4119637ba385776d6d06bd14e2b89af57bc27844fe594a189675b921021e7"
+  }
+ },
+ "dbinfo": {
+  "entries": 500143,
+  "eligible_logs": 199648,
+  "vehicles": 23588
+ },
+ "batch2_select": {
+  "start": "8",
+  "sample_vehicles": 23588,
+  "below_start": 18472,
+  "batch2_candidates": 5116
+ },
+ "stop": "time budget",
+ "attempted": 1952,
+ "read": 1469,
+ "minutes": 240.0
+}

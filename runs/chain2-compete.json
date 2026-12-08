@@ -1,0 +1,89 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "gnss-rfi-chain2-v1",
+ "id": "4b85a6bdc4de",
+ "field": "robotics-hardware",
+ "run": "20261207T081216Z-robotics-hardware",
+ "kind": "compete",
+ "status": "failed",
+ "reason": "run step exited 124",
+ "host": "dell",
+ "image": "python:3.12",
+ "started_at": "2026-12-07T13:20:15.787888+00:00",
+ "finished_at": "2026-12-08T00:35:58.309356+00:00",
+ "duration_seconds": 40542,
+ "limits": {
+  "cpu": 1.0,
+  "memory_gb": 1.0,
+  "timeout_minutes": 660.0
+ },
+ "peak_memory_gb": 0.18,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install --no-cache-dir numpy \"pyulog<2\" \"ijson<4\"",
+   "exit": 0,
+   "seconds": 10
+  },
+  {
+   "step": "setup-02-python",
+   "cmd": "python -c \"import urllib.request as u; [u.urlretrieve('https://raw.githubusercontent.com/munimtechnologies/drone-gnss-rfi/main/' + n, n) for n in ('dbinfo_gzip.py', 'test_dbinfo_gzip.py', 'NOTE-2026-12-02-gzip.md')]\"",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "setup-03-python",
+   "cmd": "python dbinfo_gzip.py fetch batch2 scint",
+   "exit": 0,
+   "seconds": 2
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v test_dbinfo_gzip",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python -m unittest discover -v -s batch2",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "run-03-python",
+   "cmd": "python run_scint_tests.py",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "run-04-python",
+   "cmd": "python -u dbinfo_gzip.py chain batch2 scint --out-dir /out",
+   "exit": 124,
+   "seconds": 39736
+  }
+ ],
+ "out_files": [
+  "batch2/batch2-job.json",
+  "batch2/gzfix.json",
+  "batch2/job-fetched.json",
+  "batch2/rows.jsonl",
+  "batch2/summary-pooled.json",
+  "batch2/summary.json",
+  "scint/gzfix.json",
+  "scint/rows.jsonl"
+ ],
+ "out_files_total": 8,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-04-python stdout]  {\n  \"H1_spoof_hot_vs_rest\": {\n   \"hot\": [\n    0,\n    70\n   ],\n   \"rest\": [\n    25,\n    1196\n   ],\n   \"hot_ci\": [\n    0.0,\n    0.05202306241026692\n   ],\n   \"rest_ci\": [\n    0.014198106423552952,\n    0.030675704549451836\n   ],\n   \"diff\": -0.0209,\n   \"p\": 1.0,\n   \"result\": \"failed\"\n  },\n  \"H2_background_rate\": {\n   \"rest\": [\n    25,\n    1196\n   ],\n   \"rest_ci\": [\n    0.014198106423552952,\n    0.030675704549451836\n   ],\n   \"limit\": 0.12,\n   \"result\": \"held\"\n  },\n  \"H3_background_not_manipulated\": {\n   \"manipulated\": [\n    2,\n    25\n   ],\n   \"limit\": 0.2,\n   \"result\": \"held\"\n  },\n  \"H4_jam_hot_vs_rest\": {\n   \"hot\": [\n    27,\n    48\n   ],\n   \"rest\": [\n    712,\n    1176\n   ],\n   \"hot_ci\": [\n    0.42275017419827776,\n    0.6929873095934576\n   ],\n   \"rest_ci\": [\n    0.5772080754011873,\n    0.6329896576466812\n   ],\n   \"diff\": -0.0429,\n   \"p\": 0.7735352072291714,\n   \"result\": \"failed\"\n  },\n  \"H5_self_interference\": {\n   \"armed_higher\": [\n    11,\n    44\n   ],\n   \"ci\": [\n    0.14574213828964888,\n    0.3944056635895915\n   ],\n   \"limit\": 0.6,\n   \"result\": \"failed\"\n  }\n }\n}\n{\"study\": \"batch2\", \"exit\": 0}\nWarning: no subscription found for message id 255. Continuing, but file is most likely corrupt\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261207T081216Z-robotics-hardware\\gnss)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-pace-f, kept for later jobs)"
+ },
+ "note": ""
+}

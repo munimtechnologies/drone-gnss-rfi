@@ -1,0 +1,36 @@
+{
+ "dbinfo_gzip": "0.1.0",
+ "study": "scint",
+ "ok": true,
+ "started": "2026-12-07T17:23:00Z",
+ "own_published": {
+  "ok": true,
+  "waited_min": 0.0,
+  "sha256": {
+   "dbinfo_gzip.py": "9a2ee1d78a78e51ba2b867daf6a0980a057b8ed33986c7e5ff2b40be65a22369",
+   "NOTE-2026-12-02-gzip.md": "4f683e48173fbd1f8742297520d721dcb591b53a58e1af2fe3db6191499430e4"
+  }
+ },
+ "frozen_sha256": {
+  "scint/PLAN-scint.md": "8cc186ec7edd64414dfe3af89a82e74de2c4344815426a9460492f68d83513ce",
+  "scint/scintwatch.py": "a8d9177396c39227003e3f10af8e699033db744547172be28d745d819801e74d",
+  "scint/run_scint.py": "f2bff2c9cd1917e6d15c509b205fc2112fd11b05aaa59625ae692c2169989c2d",
+  "scint/test_scintwatch.py": "01a275227b4f9af056d93b2a9da89ade868f111865eb629a827651ecf5acce67"
+ },
+ "study1_code_on_main": {
+  "PLAN.md": "afa563a22130b54294cc3dbb0d5268d0c66043abda8d5aa4421c3399653b79f5",
+  "gnsswatch.py": "a6b00123c75b2fbf30fe988552925bcd591efbf4fe28bd3fe4f300fc15dda576",
+  "run_gnsswatch.py": "abc4119637ba385776d6d06bd14e2b89af57bc27844fe594a189675b921021e7"
+ },
+ "study1_pin_ok": true,
+ "last_commit": {
+  "PLAN.md": "2026-11-17T09:48:21Z",
+  "gnsswatch.py": "2026-11-17T09:48:21Z",
+  "run_gnsswatch.py": "2026-11-17T09:48:21Z",
+  "scint/PLAN-scint.md": "2026-11-18T13:47:47Z",
+  "scint/run_scint.py": "2026-11-18T13:47:47Z",
+  "scint/scintwatch.py": "2026-11-18T13:47:47Z",
+  "scint/test_scintwatch.py": "2026-11-18T13:47:47Z"
+ },
+ "ijson_patched": true
+}

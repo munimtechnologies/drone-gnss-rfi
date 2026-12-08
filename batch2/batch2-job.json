@@ -1,0 +1,44 @@
+{
+ "run_batch2": "0.1.0",
+ "mode": "batch2",
+ "ok": true,
+ "started": "2026-12-07T13:22:46Z",
+ "published_check": {
+  "ok": true,
+  "waited_min": 0.0,
+  "sha256": {
+   "batch2/PLAN-batch2.md": "35db0e8a224da7be12008e3a9dfc03e9c2815aa33545cd9b24a6bcd9219dd3d8",
+   "batch2/run_batch2.py": "4a1703c807bf480167dcdce346e7bb1a4b78317c2dd9d274457c3ddc441c30ba"
+  }
+ },
+ "study1_code": {
+  "sha256": {
+   "PLAN.md": "afa563a22130b54294cc3dbb0d5268d0c66043abda8d5aa4421c3399653b79f5",
+   "gnsswatch.py": "a6b00123c75b2fbf30fe988552925bcd591efbf4fe28bd3fe4f300fc15dda576",
+   "run_gnsswatch.py": "abc4119637ba385776d6d06bd14e2b89af57bc27844fe594a189675b921021e7"
+  },
+  "pinned_by_batch1_job": {
+   "PLAN.md": "afa563a22130b54294cc3dbb0d5268d0c66043abda8d5aa4421c3399653b79f5",
+   "gnsswatch.py": "a6b00123c75b2fbf30fe988552925bcd591efbf4fe28bd3fe4f300fc15dda576",
+   "run_gnsswatch.py": "abc4119637ba385776d6d06bd14e2b89af57bc27844fe594a189675b921021e7"
+  },
+  "match": true
+ },
+ "study1_versions": {
+  "gnsswatch": "0.1.0",
+  "run_gnsswatch": "0.1.0"
+ },
+ "batch2_job_exit": 0,
+ "batch2_select": {
+  "start": "8",
+  "sample_vehicles": 23588,
+  "below_start": 18472,
+  "batch2_candidates": 5116
+ },
+ "batch1_rows": {
+  "path": "study1/rows.jsonl",
+  "sha256": "8160b47afc021670db68a52c26f34b3599cdb455bd493b5c113680cbe79338f7",
+  "rows": 2088
+ },
+ "pooled": "written"
+}

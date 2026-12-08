@@ -1,0 +1,6 @@
+# drone-gnss-rfi study 2 pooled (batch 1 + batch 2) GPSJam same-day match, frozen run_match_pooled.py.
+pip install --no-cache-dir "h3>=4,<5"
+python wait_url.py 150 https://raw.githubusercontent.com/munimtechnologies/drone-gnss-rfi/main/batch2/rows.jsonl batch2-rows-published.jsonl
+python fetch_frozen.py munimtechnologies/drone-gnss-rfi main study2/run_match_pooled.py study2/PLAN-matched-pooled.md study2/test_match_pooled.py
+python -m unittest -v test_match_pooled
+python -u run_match_pooled.py --out-dir @OUT@

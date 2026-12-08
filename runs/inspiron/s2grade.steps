@@ -1,0 +1,5 @@
+# drone-gnss-rfi study S2: grade the 2,800 published rows with the frozen scintwatch (NOTE-2026-12-08-chain2-timeout.md). Reads only GitHub.
+python wait_url.py 150 https://raw.githubusercontent.com/munimtechnologies/drone-gnss-rfi/main/scint_regrade.py scint_regrade.py https://raw.githubusercontent.com/munimtechnologies/drone-gnss-rfi/main/test_scint_regrade.py test_scint_regrade.py https://raw.githubusercontent.com/munimtechnologies/drone-gnss-rfi/main/NOTE-2026-12-08-chain2-timeout.md NOTE-2026-12-08-chain2-timeout.md https://raw.githubusercontent.com/munimtechnologies/drone-gnss-rfi/main/scint/rows.jsonl rows.jsonl
+python fetch_frozen.py munimtechnologies/drone-gnss-rfi main scint/scintwatch.py scint/PLAN-scint.md
+python -m unittest -v test_scint_regrade
+python -u scint_regrade.py --rows rows.jsonl --scintwatch scintwatch.py --out-dir @OUT@

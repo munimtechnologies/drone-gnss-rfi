@@ -1,0 +1,743 @@
+{
+ "run_match_pooled": "0.1.0",
+ "inputs": {
+  "study1/rows.jsonl": {
+   "sha256": "8160b47afc021670db68a52c26f34b3599cdb455bd493b5c113680cbe79338f7",
+   "rows": 2088
+  },
+  "batch2/rows.jsonl": {
+   "sha256": "e30c889289021a60cb878b29371ee9da1bad26f93c2998336912f2e88511772b",
+   "rows": 1952
+  },
+  "overlap_dropped": 0,
+  "pooled_rows": 4040
+ },
+ "frozen_study2": {
+  "study2/PLAN-matched.md": "74c5e0bc55bc549b24f154c74711dc524666dcbfa79e014b3a74526aa978a47d",
+  "study2/gpsjam_match.py": "57b6b99b8114ab26d9110a576109ecc74e9a3de027132df5988b54cba4e540fe",
+  "study2/run_match.py": "3801b118fb37246dccaf198ee046a33361b4e8301c19ae85c9dafada86f36cbd"
+ },
+ "matched_records": 2650,
+ "batch_records": {
+  "batch1": 1374,
+  "batch2": 1276
+ },
+ "batch1_source": {
+  "path": null,
+  "note": "study 2's batch-1 summary was not on main; the batch-1 subset of this job stands in"
+ },
+ "grade_batch1_subset": {
+  "threshold": 0.05,
+  "known": 1087,
+  "exposed": 62,
+  "M1_spoof_exposed_vs_not": {
+   "exposed": [
+    1,
+    33
+   ],
+   "unexposed": [
+    13,
+    528
+   ],
+   "exposed_ci": [
+    0.00536941053687183,
+    0.1531872538211892
+   ],
+   "unexposed_ci": [
+    0.014444231422031913,
+    0.04166545751960233
+   ],
+   "diff": 0.0057,
+   "p": 0.5764373152237786,
+   "result": "failed"
+  },
+  "M2_spoof_dose": {
+   "n": [
+    14,
+    547
+   ],
+   "auc": 0.5995,
+   "p": 0.1002185763320837,
+   "result": "failed"
+  },
+  "M3_jam_disarmed_exposed_vs_not": {
+   "n": [
+    3,
+    52
+   ],
+   "result": "too few"
+  },
+  "M4_manipulated_exposed_vs_not": {
+   "exposed": [
+    0,
+    62
+   ],
+   "unexposed": [
+    5,
+    1025
+   ],
+   "exposed_ci": [
+    0.0,
+    0.058344072101372484
+   ],
+   "unexposed_ci": [
+    0.002085356783092099,
+    0.0113680851462017
+   ],
+   "diff": -0.0049,
+   "p": 1.0,
+   "result": "failed"
+  }
+ },
+ "grade_batch1_used": {
+  "threshold": 0.05,
+  "known": 1087,
+  "exposed": 62,
+  "M1_spoof_exposed_vs_not": {
+   "exposed": [
+    1,
+    33
+   ],
+   "unexposed": [
+    13,
+    528
+   ],
+   "exposed_ci": [
+    0.00536941053687183,
+    0.1531872538211892
+   ],
+   "unexposed_ci": [
+    0.014444231422031913,
+    0.04166545751960233
+   ],
+   "diff": 0.0057,
+   "p": 0.5764373152237786,
+   "result": "failed"
+  },
+  "M2_spoof_dose": {
+   "n": [
+    14,
+    547
+   ],
+   "auc": 0.5995,
+   "p": 0.1002185763320837,
+   "result": "failed"
+  },
+  "M3_jam_disarmed_exposed_vs_not": {
+   "n": [
+    3,
+    52
+   ],
+   "result": "too few"
+  },
+  "M4_manipulated_exposed_vs_not": {
+   "exposed": [
+    0,
+    62
+   ],
+   "unexposed": [
+    5,
+    1025
+   ],
+   "exposed_ci": [
+    0.0,
+    0.058344072101372484
+   ],
+   "unexposed_ci": [
+    0.002085356783092099,
+    0.0113680851462017
+   ],
+   "diff": -0.0049,
+   "p": 1.0,
+   "result": "failed"
+  }
+ },
+ "grade_batch2_alone": {
+  "threshold": 0.05,
+  "known": 997,
+  "exposed": 56,
+  "M1_spoof_exposed_vs_not": {
+   "exposed": [
+    1,
+    32
+   ],
+   "unexposed": [
+    7,
+    451
+   ],
+   "exposed_ci": [
+    0.005537860164003122,
+    0.15744263820012558
+   ],
+   "unexposed_ci": [
+    0.0075382987947893495,
+    0.03168736648856715
+   ],
+   "diff": 0.0157,
+   "p": 0.4245209088337362,
+   "result": "failed"
+  },
+  "M2_spoof_dose": {
+   "n": [
+    8,
+    475
+   ],
+   "result": "too few"
+  },
+  "M3_jam_disarmed_exposed_vs_not": {
+   "n": [
+    10,
+    74
+   ],
+   "auc": 0.6953,
+   "p": 0.023224071030340358,
+   "result": "held"
+  },
+  "M4_manipulated_exposed_vs_not": {
+   "exposed": [
+    1,
+    56
+   ],
+   "unexposed": [
+    2,
+    941
+   ],
+   "exposed_ci": [
+    0.0031592103419746734,
+    0.09445637149397576
+   ],
+   "unexposed_ci": [
+    0.0005830545646493589,
+    0.007716177806548087
+   ],
+   "diff": 0.0157,
+   "p": 0.1593688251288952,
+   "result": "failed"
+  }
+ },
+ "grade_pooled": {
+  "threshold": 0.05,
+  "known": 2084,
+  "exposed": 118,
+  "M1_spoof_exposed_vs_not": {
+   "exposed": [
+    2,
+    65
+   ],
+   "unexposed": [
+    20,
+    979
+   ],
+   "exposed_ci": [
+    0.008478997236440126,
+    0.10542705523577942
+   ],
+   "unexposed_ci": [
+    0.01326298728908611,
+    0.03134385995695828
+   ],
+   "diff": 0.0103,
+   "p": 0.4029578302645228,
+   "result": "failed"
+  },
+  "M2_spoof_dose": {
+   "n": [
+    22,
+    1022
+   ],
+   "auc": 0.6193,
+   "p": 0.027067732596079416,
+   "result": "held"
+  },
+  "M3_jam_disarmed_exposed_vs_not": {
+   "n": [
+    13,
+    126
+   ],
+   "auc": 0.6474,
+   "p": 0.04051685747905039,
+   "result": "held"
+  },
+  "M4_manipulated_exposed_vs_not": {
+   "exposed": [
+    1,
+    118
+   ],
+   "unexposed": [
+    7,
+    1966
+   ],
+   "exposed_ci": [
+    0.0014975405219652578,
+    0.04644557241540204
+   ],
+   "unexposed_ci": [
+    0.0017257873968666727,
+    0.007331519596446109
+   ],
+   "diff": 0.0049,
+   "p": 0.3731908878908605,
+   "result": "failed"
+  }
+ },
+ "headline": {
+  "M1_spoof_exposed_vs_not": {
+   "batch1": "failed",
+   "batch2_alone": "failed",
+   "pooled": "failed",
+   "headline": "failed",
+   "source": "batch 1",
+   "replicated": true
+  },
+  "M2_spoof_dose": {
+   "batch1": "failed",
+   "batch2_alone": "too few",
+   "pooled": "held",
+   "headline": "failed",
+   "source": "batch 1",
+   "replicated": false
+  },
+  "M3_jam_disarmed_exposed_vs_not": {
+   "batch1": "too few",
+   "batch2_alone": "held",
+   "pooled": "held",
+   "headline": "held",
+   "source": "pooled",
+   "replicated": null
+  },
+  "M4_manipulated_exposed_vs_not": {
+   "batch1": "failed",
+   "batch2_alone": "failed",
+   "pooled": "failed",
+   "headline": "failed",
+   "source": "batch 1",
+   "replicated": true
+  }
+ },
+ "described_batch2": {
+  "records": 1276,
+  "known": 997,
+  "day_status": {
+   "ok": 997,
+   "low coverage": 265,
+   "suspect day": 10,
+   "no gpsjam day": 4
+  },
+  "bins": [
+   {
+    "share": [
+     0.0,
+     0.01
+    ],
+    "logs": 902,
+    "spoof_reporting": 430,
+    "spoof_any": 7,
+    "spoof_sustained": 0,
+    "jam_reporting": 423,
+    "jam_warn": 263,
+    "manipulated": 2,
+    "jam_dis_median": 0.0
+   },
+   {
+    "share": [
+     0.01,
+     0.02
+    ],
+    "logs": 20,
+    "spoof_reporting": 10,
+    "spoof_any": 0,
+    "spoof_sustained": 0,
+    "jam_reporting": 11,
+    "jam_warn": 6,
+    "manipulated": 0,
+    "jam_dis_median": 7.5
+   },
+   {
+    "share": [
+     0.02,
+     0.05
+    ],
+    "logs": 19,
+    "spoof_reporting": 11,
+    "spoof_any": 0,
+    "spoof_sustained": 0,
+    "jam_reporting": 7,
+    "jam_warn": 3,
+    "manipulated": 0,
+    "jam_dis_median": 11.5
+   },
+   {
+    "share": [
+     0.05,
+     0.1
+    ],
+    "logs": 15,
+    "spoof_reporting": 10,
+    "spoof_any": 0,
+    "spoof_sustained": 0,
+    "jam_reporting": 4,
+    "jam_warn": 2,
+    "manipulated": 0,
+    "jam_dis_median": 12.0
+   },
+   {
+    "share": [
+     0.1,
+     1.0
+    ],
+    "logs": 41,
+    "spoof_reporting": 22,
+    "spoof_any": 1,
+    "spoof_sustained": 0,
+    "jam_reporting": 15,
+    "jam_warn": 9,
+    "manipulated": 1,
+    "jam_dis_median": 27.5
+   }
+  ],
+  "m1_other_thresholds": {
+   "0.02": {
+    "exposed": [
+     1,
+     43
+    ],
+    "unexposed": [
+     7,
+     440
+    ],
+    "exposed_ci": [
+     0.004117087274333769,
+     0.12058993440607177
+    ],
+    "unexposed_ci": [
+     0.007727265610225775,
+     0.03247055382759702
+    ],
+    "diff": 0.0073,
+    "p": 0.5284183563963626,
+    "result": "failed"
+   },
+   "0.1": {
+    "exposed": [
+     1,
+     22
+    ],
+    "unexposed": [
+     7,
+     461
+    ],
+    "exposed_ci": [
+     0.00806942762126385,
+     0.21798045838657332
+    ],
+    "unexposed_ci": [
+     0.007374356517310771,
+     0.0310074583620204
+    ],
+    "diff": 0.0303,
+    "p": 0.3132226109510478,
+    "result": "failed"
+   }
+  },
+  "exposed_cells_1deg": {
+   "39,32": {
+    "logs": 6,
+    "spoof_reporting": 1,
+    "spoof_any": 1,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "34,33": {
+    "logs": 4,
+    "spoof_reporting": 4,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "32,34": {
+    "logs": 4,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "35,33": {
+    "logs": 3,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "32,35": {
+    "logs": 3,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "19,-100": {
+    "logs": 2,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "31,34": {
+    "logs": 2,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "30,34": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "55,48": {
+    "logs": 2,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "24,55": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "gulf"
+    ]
+   },
+   "40,32": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "41,28": {
+    "logs": 2,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "41,29": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "56,37": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "52,21": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "54,37": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 1,
+    "regions": [
+     "rest"
+    ]
+   },
+   "40,29": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "39,31": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "53,55": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "40,33": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "54,25": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "baltic"
+    ]
+   },
+   "56,40": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "57,40": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "55,36": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "55,34": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "33,73": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "55,37": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "54,31": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "54,36": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "56,44": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "61,23": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "59,30": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "59,31": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   }
+  }
+ },
+ "attribution": "Aircraft interference data: GPSJam (gpsjam.org) by John Wiseman, from airplanes.live and ADS-B Exchange aircraft navigation-accuracy reports."
+}

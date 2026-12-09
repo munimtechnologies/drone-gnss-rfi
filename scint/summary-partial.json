@@ -1,0 +1,329 @@
+{
+ "scint_regrade": "0.1.0",
+ "scintwatch": "0.1.0",
+ "inputs_sha256": {
+  "rows.jsonl": "2a081e19b90bf330a8567003fb5317d41a201d7fa60a607bc982f9c52171f94c",
+  "scintwatch.py": "a8d9177396c39227003e3f10af8e699033db744547172be28d745d819801e74d"
+ },
+ "deviation": "S2 stopped by the container's 660-minute limit at 2800 reads, before its own 540-minute budget; graded on those reads as if stopped by the read cap (NOTE-2026-12-08-chain2-timeout.md). V1 (pyulog cross-check) was held in memory and is lost; batch 2's V1 with the same reader held.",
+ "tally": {
+  "rows": 2800,
+  "survey_reads": 2743,
+  "pair_reads": 57,
+  "night_low_mid_survey": 44,
+  "pairings_found": 11,
+  "pairings_without_day": 33,
+  "orphan_pair_reads": 0,
+  "last_pairing_cut_off": false
+ },
+ "survey_usable": 1694,
+ "pairs": 11,
+ "grade": {
+  "N1_eph_low_pairs": {
+   "pairs": 7,
+   "worse": 3,
+   "better": 4,
+   "ties": 0,
+   "p": 0.773438,
+   "median_ratio": 0.9352,
+   "result": "too few"
+  },
+  "N0_eph_mid_pairs": {
+   "pairs": 4,
+   "worse": 0,
+   "better": 2,
+   "ties": 2,
+   "p": 1.0,
+   "median_ratio": 0.8838,
+   "result": "too few"
+  },
+  "N2_fix_loss_did": {
+   "low_night": [
+    0,
+    12
+   ],
+   "low_day": [
+    1,
+    344
+   ],
+   "mid_night": [
+    0,
+    32
+   ],
+   "mid_day": [
+    2,
+    397
+   ],
+   "result": "too few"
+  },
+  "N3_degraded_eph_did": {
+   "low_night": [
+    1,
+    11
+   ],
+   "low_day": [
+    55,
+    333
+   ],
+   "mid_night": [
+    3,
+    32
+   ],
+   "mid_day": [
+    66,
+    388
+   ],
+   "result": "too few",
+   "day_median_eph": {
+    "low": 0.7010000348091125,
+    "mid": 0.6352574229240417
+   }
+  },
+  "N4_sats_low_pairs": {
+   "pairs": 7,
+   "worse": 3,
+   "better": 4,
+   "ties": 0,
+   "p": 0.773438,
+   "median_drop": -2,
+   "result": "too few"
+  },
+  "N5_rtk_low_pairs": {
+   "pairs": 0,
+   "worse": 0,
+   "better": 0,
+   "ties": 0,
+   "p": 1.0,
+   "result": "too few"
+  },
+  "headline": "too few low-latitude night/day pairs to test"
+ },
+ "described": {
+  "survey_by_band_class": {
+   "low/day": 344,
+   "low/dusk": 86,
+   "low/late": 16,
+   "low/night": 12,
+   "mid/day": 397,
+   "mid/dusk": 42,
+   "mid/late": 22,
+   "mid/night": 32,
+   "other/day": 622,
+   "other/dusk": 87,
+   "other/late": 17,
+   "other/night": 17
+  },
+  "pairs_by_band": {
+   "mid": 4,
+   "low": 7
+  },
+  "rates_by_band_class": {
+   "low/day": {
+    "logs": 344,
+    "fix_loss": [
+     1,
+     344
+    ],
+    "degraded_eph": [
+     55,
+     333
+    ]
+   },
+   "low/dusk": {
+    "logs": 86,
+    "fix_loss": [
+     0,
+     86
+    ],
+    "degraded_eph": [
+     11,
+     83
+    ]
+   },
+   "low/night": {
+    "logs": 12,
+    "fix_loss": [
+     0,
+     12
+    ],
+    "degraded_eph": [
+     1,
+     11
+    ]
+   },
+   "mid/day": {
+    "logs": 397,
+    "fix_loss": [
+     2,
+     397
+    ],
+    "degraded_eph": [
+     66,
+     388
+    ]
+   },
+   "mid/dusk": {
+    "logs": 42,
+    "fix_loss": [
+     3,
+     42
+    ],
+    "degraded_eph": [
+     10,
+     41
+    ]
+   },
+   "mid/night": {
+    "logs": 32,
+    "fix_loss": [
+     0,
+     32
+    ],
+    "degraded_eph": [
+     3,
+     32
+    ]
+   }
+  },
+  "low_night_by_local_time": {
+   "19:30-21:00": {
+    "logs": 6,
+    "fix_loss": [
+     0,
+     6
+    ],
+    "degraded_eph": [
+     0,
+     6
+    ]
+   },
+   "21:00-23:00": {
+    "logs": 4,
+    "fix_loss": [
+     0,
+     4
+    ],
+    "degraded_eph": [
+     1,
+     4
+    ]
+   },
+   "23:00-01:00": {
+    "logs": 2,
+    "fix_loss": [
+     0,
+     2
+    ],
+    "degraded_eph": [
+     0,
+     1
+    ]
+   }
+  },
+  "low_night_by_sector": {
+   "africa-europe": {
+    "logs": 1,
+    "fix_loss": [
+     0,
+     1
+    ],
+    "degraded_eph": [
+     0,
+     1
+    ]
+   },
+   "asia-pacific": {
+    "logs": 11,
+    "fix_loss": [
+     0,
+     11
+    ],
+    "degraded_eph": [
+     1,
+     10
+    ]
+   }
+  },
+  "low_night_by_upload_month": {
+   "03": {
+    "logs": 4,
+    "fix_loss": [
+     0,
+     4
+    ],
+    "degraded_eph": [
+     1,
+     3
+    ]
+   },
+   "04": {
+    "logs": 2,
+    "fix_loss": [
+     0,
+     2
+    ],
+    "degraded_eph": [
+     0,
+     2
+    ]
+   },
+   "09": {
+    "logs": 5,
+    "fix_loss": [
+     0,
+     5
+    ],
+    "degraded_eph": [
+     0,
+     5
+    ]
+   },
+   "11": {
+    "logs": 1,
+    "fix_loss": [
+     0,
+     1
+    ],
+    "degraded_eph": [
+     0,
+     1
+    ]
+   }
+  },
+  "low_night_by_upload_year": {
+   "2024": {
+    "logs": 2,
+    "fix_loss": [
+     0,
+     2
+    ],
+    "degraded_eph": [
+     0,
+     1
+    ]
+   },
+   "2025": {
+    "logs": 5,
+    "fix_loss": [
+     0,
+     5
+    ],
+    "degraded_eph": [
+     1,
+     5
+    ]
+   },
+   "2026": {
+    "logs": 5,
+    "fix_loss": [
+     0,
+     5
+    ],
+    "degraded_eph": [
+     0,
+     5
+    ]
+   }
+  }
+ }
+}

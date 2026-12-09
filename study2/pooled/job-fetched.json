@@ -1,0 +1,39 @@
+{
+ "run_match": "0.1.0",
+ "gpsjam_match": "0.1.0",
+ "ok": true,
+ "attribution": "Aircraft interference data: GPSJam (gpsjam.org) by John Wiseman, from airplanes.live and ADS-B Exchange aircraft navigation-accuracy reports.",
+ "started": "2026-12-08T17:25:48Z",
+ "published_check": {
+  "ok": true,
+  "waited_min": 0.0,
+  "sha256": {
+   "study2/PLAN-matched.md": "74c5e0bc55bc549b24f154c74711dc524666dcbfa79e014b3a74526aa978a47d",
+   "study2/gpsjam_match.py": "57b6b99b8114ab26d9110a576109ecc74e9a3de027132df5988b54cba4e540fe",
+   "study2/run_match.py": "3801b118fb37246dccaf198ee046a33361b4e8301c19ae85c9dafada86f36cbd"
+  }
+ },
+ "rows_input": {
+  "path": "/tmp/study2-frozen-nvpe30f7/pooled-rows.jsonl",
+  "sha256": "579786e0a408ad498c697d8c3e29057adaa12dd78cff9bc7d0e1746e0994d1c9",
+  "rows": 4040
+ },
+ "manifest": {
+  "days": 1756,
+  "first": "2022-02-14",
+  "last": "2026-12-07",
+  "suspect": 16
+ },
+ "candidates": {
+  "measured": 3031,
+  "located": 2767,
+  "dated": 2650,
+  "logs": 2650,
+  "days": 986
+ },
+ "fetch": {
+  "files": 976,
+  "minutes": 45.4,
+  "hex_cache": 120903
+ }
+}

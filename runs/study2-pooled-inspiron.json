@@ -1,0 +1,41 @@
+{
+ "name": "gnss-rfi-study2-pooled-inspiron",
+ "host": "inspiron",
+ "runtime": "venv",
+ "python": "3.12.16",
+ "started_utc": "2026-12-08T17:25:20Z",
+ "finished_utc": "2026-12-08T18:11:19Z",
+ "exit_codes": [
+  {
+   "step": 1,
+   "rc": 0,
+   "cmd": "pip install --no-cache-dir \"h3>=4,<5\""
+  },
+  {
+   "step": 2,
+   "rc": 0,
+   "cmd": "python wait_url.py 150 https://raw.githubusercontent.com/munimtechnologies/drone-gnss-rfi/main/batch2/rows.jsonl batch2-rows-published.jsonl"
+  },
+  {
+   "step": 3,
+   "rc": 0,
+   "cmd": "python fetch_frozen.py munimtechnologies/drone-gnss-rfi main study2/run_match_pooled.py study2/PLAN-matched-pooled.md study2/test_match_pooled.py"
+  },
+  {
+   "step": 4,
+   "rc": 0,
+   "cmd": "python -m unittest -v test_match_pooled"
+  },
+  {
+   "step": 5,
+   "rc": 0,
+   "cmd": "python -u run_match_pooled.py --out-dir /home/sheehan/mv2-robo-jobs/gnss-rfi-study2-pooled-inspiron/out"
+  }
+ ],
+ "ok": true,
+ "tests_passed": true,
+ "source_sha256_lf": {
+  "fetch_frozen.py": "6c8cbc1c31225be50df6f9cc903995525ed98d0d64d61c09573600b9b8d9fdec",
+  "wait_url.py": "97b9c59dd6fa561d673f7ccf99442f30051d5d229e63bdec677223f3a4239b9e"
+ }
+}

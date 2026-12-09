@@ -1,0 +1,659 @@
+{
+ "gpsjam_match": "0.1.0",
+ "attribution": "Aircraft interference data: GPSJam (gpsjam.org) by John Wiseman, from airplanes.live and ADS-B Exchange aircraft navigation-accuracy reports.",
+ "rows_input": {
+  "path": "/tmp/study2-frozen-nvpe30f7/pooled-rows.jsonl",
+  "sha256": "579786e0a408ad498c697d8c3e29057adaa12dd78cff9bc7d0e1746e0994d1c9",
+  "rows": 4040
+ },
+ "candidates": {
+  "measured": 3031,
+  "located": 2767,
+  "dated": 2650,
+  "logs": 2650,
+  "days": 986
+ },
+ "grade": {
+  "threshold": 0.05,
+  "known": 2084,
+  "exposed": 118,
+  "M1_spoof_exposed_vs_not": {
+   "exposed": [
+    2,
+    65
+   ],
+   "unexposed": [
+    20,
+    979
+   ],
+   "exposed_ci": [
+    0.008478997236440126,
+    0.10542705523577942
+   ],
+   "unexposed_ci": [
+    0.01326298728908611,
+    0.03134385995695828
+   ],
+   "diff": 0.0103,
+   "p": 0.4029578302645228,
+   "result": "failed"
+  },
+  "M2_spoof_dose": {
+   "n": [
+    22,
+    1022
+   ],
+   "auc": 0.6193,
+   "p": 0.027067732596079416,
+   "result": "held"
+  },
+  "M3_jam_disarmed_exposed_vs_not": {
+   "n": [
+    13,
+    126
+   ],
+   "auc": 0.6474,
+   "p": 0.04051685747905039,
+   "result": "held"
+  },
+  "M4_manipulated_exposed_vs_not": {
+   "exposed": [
+    1,
+    118
+   ],
+   "unexposed": [
+    7,
+    1966
+   ],
+   "exposed_ci": [
+    0.0014975405219652578,
+    0.04644557241540204
+   ],
+   "unexposed_ci": [
+    0.0017257873968666727,
+    0.007331519596446109
+   ],
+   "diff": 0.0049,
+   "p": 0.3731908878908605,
+   "result": "failed"
+  }
+ },
+ "described": {
+  "records": 2650,
+  "known": 2084,
+  "day_status": {
+   "ok": 2084,
+   "low coverage": 539,
+   "suspect day": 20,
+   "no gpsjam day": 7
+  },
+  "bins": [
+   {
+    "share": [
+     0.0,
+     0.01
+    ],
+    "logs": 1886,
+    "spoof_reporting": 936,
+    "spoof_any": 20,
+    "spoof_sustained": 1,
+    "jam_reporting": 887,
+    "jam_warn": 529,
+    "manipulated": 6,
+    "jam_dis_median": 4.0
+   },
+   {
+    "share": [
+     0.01,
+     0.02
+    ],
+    "logs": 36,
+    "spoof_reporting": 18,
+    "spoof_any": 0,
+    "spoof_sustained": 0,
+    "jam_reporting": 17,
+    "jam_warn": 9,
+    "manipulated": 1,
+    "jam_dis_median": 7.5
+   },
+   {
+    "share": [
+     0.02,
+     0.05
+    ],
+    "logs": 44,
+    "spoof_reporting": 25,
+    "spoof_any": 0,
+    "spoof_sustained": 0,
+    "jam_reporting": 21,
+    "jam_warn": 11,
+    "manipulated": 0,
+    "jam_dis_median": 12.0
+   },
+   {
+    "share": [
+     0.05,
+     0.1
+    ],
+    "logs": 35,
+    "spoof_reporting": 21,
+    "spoof_any": 0,
+    "spoof_sustained": 0,
+    "jam_reporting": 11,
+    "jam_warn": 7,
+    "manipulated": 0,
+    "jam_dis_median": 12.25
+   },
+   {
+    "share": [
+     0.1,
+     1.0
+    ],
+    "logs": 83,
+    "spoof_reporting": 44,
+    "spoof_any": 2,
+    "spoof_sustained": 1,
+    "jam_reporting": 31,
+    "jam_warn": 20,
+    "manipulated": 1,
+    "jam_dis_median": 26.0
+   }
+  ],
+  "m1_other_thresholds": {
+   "0.02": {
+    "exposed": [
+     2,
+     90
+    ],
+    "unexposed": [
+     20,
+     954
+    ],
+    "exposed_ci": [
+     0.006115441986325208,
+     0.07744526688625372
+    ],
+    "unexposed_ci": [
+     0.013611572650192435,
+     0.03215952904619086
+    ],
+    "diff": 0.0013,
+    "p": 0.5793565082274034,
+    "result": "failed"
+   },
+   "0.1": {
+    "exposed": [
+     2,
+     44
+    ],
+    "unexposed": [
+     20,
+     1000
+    ],
+    "exposed_ci": [
+     0.012555109949594967,
+     0.15134998437629657
+    ],
+    "unexposed_ci": [
+     0.012983682916415136,
+     0.030690005229717786
+    ],
+    "diff": 0.0255,
+    "p": 0.2363684216043972,
+    "result": "failed"
+   }
+  },
+  "exposed_cells_1deg": {
+   "39,32": {
+    "logs": 14,
+    "spoof_reporting": 7,
+    "spoof_any": 1,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "55,48": {
+    "logs": 6,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "34,33": {
+    "logs": 6,
+    "spoof_reporting": 6,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "32,34": {
+    "logs": 6,
+    "spoof_reporting": 3,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "41,29": {
+    "logs": 5,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "32,35": {
+    "logs": 4,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "40,32": {
+    "logs": 4,
+    "spoof_reporting": 3,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "54,36": {
+    "logs": 4,
+    "spoof_reporting": 4,
+    "spoof_any": 1,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "41,28": {
+    "logs": 4,
+    "spoof_reporting": 3,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "56,43": {
+    "logs": 3,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "40,33": {
+    "logs": 3,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "55,37": {
+    "logs": 3,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "31,34": {
+    "logs": 3,
+    "spoof_reporting": 3,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "40,30": {
+    "logs": 3,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "24,55": {
+    "logs": 3,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "gulf"
+    ]
+   },
+   "35,33": {
+    "logs": 3,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "56,44": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "55,34": {
+    "logs": 2,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "53,27": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "baltic"
+    ]
+   },
+   "54,40": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "60,30": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "56,37": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "40,29": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "59,30": {
+    "logs": 2,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "19,-100": {
+    "logs": 2,
+    "spoof_reporting": 2,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "30,34": {
+    "logs": 2,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "38,38": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "54,39": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "56,23": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "baltic"
+    ]
+   },
+   "40,48": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "59,28": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "baltic"
+    ]
+   },
+   "30,31": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "41,48": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "38,34": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "39,117": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "31,35": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "levant"
+    ]
+   },
+   "61,24": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "57,39": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "52,21": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "54,37": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 1,
+    "regions": [
+     "rest"
+    ]
+   },
+   "39,31": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "53,55": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "54,25": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "baltic"
+    ]
+   },
+   "56,40": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "57,40": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "55,36": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "33,73": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "54,31": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "61,23": {
+    "logs": 1,
+    "spoof_reporting": 1,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   },
+   "59,31": {
+    "logs": 1,
+    "spoof_reporting": 0,
+    "spoof_any": 0,
+    "manipulated": 0,
+    "regions": [
+     "rest"
+    ]
+   }
+  }
+ }
+}
